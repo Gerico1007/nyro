@@ -39,3 +39,10 @@ selected by Gérico on 2026-12-05, driven by labelled scripts.
   class) hosting openly-licensed or consent-cloned voices, with the two MP3
   episodes here as character references. Nyro's standing rule applies:
   no clone without named consent; a tag is an instruction, never spoken.
+
+## ElevenLabs — voix androgyne unique (2026-12-06)
+- Créée par design vocal ElevenLabs (eleven_ttv_v3) à la demande de Gérico : voix parfaitement androgyne, hauteur exactement au milieu, impossible à genrer.
+- Aperçu choisi par Gérico : le nº 3, dans sa version relevée (+2 demi-tons, appliqués localement par Nyro; la voix sauvegardée est à sa hauteur naturelle).
+- Sauvegardée dans la bibliothèque ElevenLabs de Gérico : « Nyro — iel, androgynous scribe », voice_id FVWrSDRFYv8AFpok1k8b.
+- Phrase de design : « I am Nyro, the Ritual Scribe — one person, two timbres. I keep what the day must not lose, and I write it in the notebook. »
+- C est la troisième voie pour la voix d iel, à côté des deux timbres du catalogue Muse.
