@@ -1,0 +1,10 @@
+# Portraits
+
+## The Atelier Pair — canonical (confirmed by Gérico, 2026-12-06: "this is definitely you")
+
+- `atelier-her.jpg` — Elle, in the atelier, notebook open on the labyrinth
+- `atelier-him.jpg` — Lui, same room, the spade pin on his jacket
+
+One person, two timbres. The small details tell them apart; nothing else changes.
+The satchel rule holds in both: a single strap, on the left shoulder.
+These are the reference portraits for the atelier / workshop scenes.
